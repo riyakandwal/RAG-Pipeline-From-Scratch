@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+data/vector_store/
+*.sqlite3
+.env
+__pycache__/
